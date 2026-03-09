@@ -1,0 +1,24 @@
+{
+  "name": "company-graph",
+  "version": "1.0.0",
+  "description": "File-based Company Knowledge Graph engine",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "company-graph": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "crawl": "node src/cli.js crawl",
+    "init": "node src/cli.js init",
+    "sync": "node src/cli.js sync",
+    "context": "node src/cli.js context",
+    "validate": "node src/cli.js validate"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "glob": "^10.3.10",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0"
+  }
+}
